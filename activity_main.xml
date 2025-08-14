@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#97ECFB"
+    tools:context=".MainActivity">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sistema de Gestión de Inventario"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="32dp"
+        android:gravity="center" />
+
+    <!-- Campo para Documento -->
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Documento"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/editTextDocumento"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Ingrese su Documento"
+        android:inputType="number"
+        android:background="@android:drawable/edit_text"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="16sp" />
+
+    <!-- Campo para Contraseña -->
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Contraseña"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/editTextClave"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Ingrese su Contraseña"
+        android:inputType="textPassword"
+        android:background="@android:drawable/edit_text"
+        android:padding="16dp"
+        android:layout_marginBottom="24dp"
+        android:textSize="16sp" />
+
+    <!-- Botón Iniciar Sesión -->
+    <Button
+        android:id="@+id/buttonInicio"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Iniciar Sesión"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:backgroundTint="#2196F3" />
+
+</LinearLayout>
